@@ -55,3 +55,7 @@ start.err.log
 
 # solana keypairs
 *-keypair.json
+
+CLAUDE.md
+AGENTS.md
+.claude/
